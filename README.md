@@ -129,7 +129,7 @@ The actual Windows executable is located in the main folder:
 
 `STRITORAIGE.exe`
 
-STRITORAIGE does not require `run.bat`. Start the game directly with `STRITORAIGE.exe`.
+Start the game directly with `STRITORAIGE.exe`.
 
 Do not remove or move `SDL2.dll` from the STRITORAIGE folder.
 
