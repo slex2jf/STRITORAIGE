@@ -108,7 +108,6 @@ The main files are organized like this:
 - `STRITORAIGE.exe` - Windows x86-64 game executable.
 - `SDL2.dll` - required runtime library. Keep it in the same folder as `STRITORAIGE.exe`.
 - `rom/` - folder where you must place your ROM.
-- `run.bat` - recommended launcher used to start STRITORAIGE.
 
 ### ROM location
 
@@ -124,13 +123,13 @@ The complete ROM path must be:
 
 Return to the main `StreetsOfRage1-Recomp-Windows-Portable` folder.
 
-Double-click `run.bat` to start the game.
+Double-click `STRITORAIGE.exe` to start the game.
 
 The actual Windows executable is located in the main folder:
 
 `STRITORAIGE.exe`
 
-Using `run.bat` is recommended because it verifies the ROM before launching `STRITORAIGE.exe`.
+STRITORAIGE does not require `run.bat`. Start the game directly with `STRITORAIGE.exe`.
 
 Do not remove or move `SDL2.dll` from the STRITORAIGE folder.
 
@@ -144,6 +143,6 @@ Linux:
 Windows:
 - ROM: `rom/Streets of Rage.bin`
 - Executable: `STRITORAIGE.exe`
-- Start with: `run.bat`
+- Start with: `STRITORAIGE.exe`
 
 The original game ROM is not distributed with STRITORAIGE.
